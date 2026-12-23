@@ -1,52 +1,102 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <base href="./">
-  <link rel="icon" href="images/logo.svg">
-  <title>Student Registration</title>
-  <style></style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="./">
+    <link rel="icon" href="images/logo.svg">
+    <title>Student Registration</title>
+    <style></style>
 </head>
+
 <body>
-<header>
-  <h1>Student Registration</h1>
-  <nav><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="internship.html">Internships</a></li><li><a href="registration.html">Register</a></li><li><a href="student-dashboard.html">Dashboard</a></li><li><a href="attendance.html">Attendance</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="faq.html">FAQ</a></li><li><a href="contact.html">Contact</a></li><li><a href="html-reference.html">HTML Reference</a></li></ul></nav>
-</header>
-<main>
-<form action="student-dashboard.html" method="post" enctype="multipart/form-data" target="_self" autocomplete="on">
-<fieldset><legend>Personal</legend>
-<p><label for="text">Full name</label> <input type="text" id="text" name="text" required autofocus minlength="3" maxlength="50" size="30" placeholder="Your name" autocapitalize="words" enterkeyhint="next"></p>
-<p><label for="password">Password</label> <input type="password" id="password" name="password" required minlength="8"></p>
-<p><label for="email">Email</label> <input type="email" id="email" name="email" required></p>
-<p><label for="number">Age</label> <input type="number" id="number" name="number" min="16" max="60" step="1" inputmode="numeric"></p>
-<p><label for="tel">Mobile</label> <input type="tel" id="tel" name="tel" pattern="[0-9]{10}" placeholder="10 digits"></p>
-<p><label for="url">GitHub URL</label> <input type="url" id="url" name="url" ></p>
-<p><label for="date">Date of birth</label> <input type="date" id="date" name="date" ></p>
-<p><label for="color">Favourite color</label> <input type="color" id="color" name="color" ></p>
-<p>Gender: <label><input type="radio" name="gender" value="f" checked> Female</label> <label><input type="radio" name="gender" value="m"> Male</label> <label><input type="radio" name="gender" value="o"> Other</label></p>
-<p><label for="address">Address</label> <textarea id="address" name="address" rows="3" spellcheck="true"></textarea></p>
-</fieldset>
-<fieldset><legend>Academic</legend>
-<p><label for="search">College</label> <input type="search" id="search" name="search" list="colleges"></p>
-<datalist id="colleges"><option value="Pune University"></option><option value="Mumbai University"></option></datalist>
-<p><label for="month">Passing month</label> <input type="month" id="month" name="month" ></p>
-<p><label for="file">Resume</label> <input type="file" id="file" name="file" accept=".pdf,.docx" multiple></p>
-</fieldset>
-<fieldset><legend>Internship</legend>
-<p><label for="domain">Domain</label> <select id="domain" name="domain" required><option value="">Choose</option><optgroup label="Development"><option>Full Stack</option><option>Python</option></optgroup><optgroup label="Data"><option>Data Analytics</option></optgroup></select></p>
-<p><label for="week">Start week</label> <input type="week" id="week" name="week" ></p>
-<p><label for="time">Preferred time</label> <input type="time" id="time" name="time" ></p>
-<p><label for="datetime-local">Interview slot</label> <input type="datetime-local" id="datetime-local" name="datetime-local" ></p>
-<p><label for="range">Skill level</label> <input type="range" id="range" name="range" min="0" max="10" step="1" value="5"></p>
-<p><label><input type="checkbox" name="agree" required> I accept the guidelines</label></p>
-<p><label for="code">Portal code</label> <input type="text" id="code" name="code" value="DT2026" readonly> <label for="ref">Referral</label> <input type="text" id="ref" name="ref" disabled></p>
-<input type="hidden" name="source" value="portal">
-</fieldset>
-<p><input type="submit" value="Submit"> <input type="reset" value="Reset"> <input type="button" value="Help" title="Contact HR for help"> <input type="image" src="images/logo.svg" alt="Submit application" width="100" height="50"> <button type="submit" formnovalidate>Save draft</button></p>
-</form>
-<form action="faq.html" novalidate><label for="ask">Quick question</label> <input type="text" id="ask" name="ask"> <button>Ask</button></form>
-</main>
-<footer><p><small>&copy; <time datetime="2026">2026</time> DevTech IT Solution</small></p></footer>
+    <header>
+        <h1>Student Registration</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="internship.html">Internships</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="student-dashboard.html">Dashboard</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="html-reference.html">HTML Reference</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <form action="student-dashboard.html" method="post" enctype="multipart/form-data" target="_self"
+            autocomplete="on">
+            <fieldset>
+                <legend>Personal</legend>
+                <p><label for="text">Full name</label> <input type="text" id="text" name="text" required autofocus
+                        minlength="3" maxlength="50" size="30" placeholder="Your name" autocapitalize="words"
+                        enterkeyhint="next"></p>
+                <p><label for="password">Password</label> <input type="password" id="password" name="password" required
+                        minlength="8"></p>
+                <p><label for="email">Email</label> <input type="email" id="email" name="email" required></p>
+                <p><label for="number">Age</label> <input type="number" id="number" name="number" min="16" max="60"
+                        step="1" inputmode="numeric"></p>
+                <p><label for="tel">Mobile</label> <input type="tel" id="tel" name="tel" pattern="[0-9]{10}"
+                        placeholder="10 digits"></p>
+                <p><label for="url">GitHub URL</label> <input type="url" id="url" name="url"></p>
+                <p><label for="date">Date of birth</label> <input type="date" id="date" name="date"></p>
+                <p><label for="color">Favourite color</label> <input type="color" id="color" name="color"></p>
+                <p>Gender: <label><input type="radio" name="gender" value="f" checked> Female</label> <label><input
+                            type="radio" name="gender" value="m"> Male</label> <label><input type="radio" name="gender"
+                            value="o"> Other</label></p>
+                <p><label for="address">Address</label> <textarea id="address" name="address" rows="3"
+                        spellcheck="true"></textarea></p>
+            </fieldset>
+            <fieldset>
+                <legend>Academic</legend>
+                <p><label for="search">College</label> <input type="search" id="search" name="search" list="colleges">
+                </p>
+                <datalist id="colleges">
+                    <option value="Pune University"></option>
+                    <option value="Mumbai University"></option>
+                </datalist>
+                <p><label for="month">Passing month</label> <input type="month" id="month" name="month"></p>
+                <p><label for="file">Resume</label> <input type="file" id="file" name="file" accept=".pdf,.docx"
+                        multiple></p>
+            </fieldset>
+            <fieldset>
+                <legend>Internship</legend>
+                <p><label for="domain">Domain</label> <select id="domain" name="domain" required>
+                        <option value="">Choose</option>
+                        <optgroup label="Development">
+                            <option>Full Stack</option>
+                            <option>Python</option>
+                        </optgroup>
+                        <optgroup label="Data">
+                            <option>Data Analytics</option>
+                        </optgroup>
+                    </select></p>
+                <p><label for="week">Start week</label> <input type="week" id="week" name="week"></p>
+                <p><label for="time">Preferred time</label> <input type="time" id="time" name="time"></p>
+                <p><label for="datetime-local">Interview slot</label> <input type="datetime-local" id="datetime-local"
+                        name="datetime-local"></p>
+                <p><label for="range">Skill level</label> <input type="range" id="range" name="range" min="0" max="10"
+                        step="1" value="5"></p>
+                <p><label><input type="checkbox" name="agree" required> I accept the guidelines</label></p>
+                <p><label for="code">Portal code</label> <input type="text" id="code" name="code" value="DT2026"
+                        readonly> <label for="ref">Referral</label> <input type="text" id="ref" name="ref" disabled></p>
+                <input type="hidden" name="source" value="portal">
+            </fieldset>
+            <p><input type="submit" value="Submit"> <input type="reset" value="Reset"> <input type="button" value="Help"
+                    title="Contact HR for help"> <input type="image" src="images/logo.svg" alt="Submit application"
+                    width="100" height="50"> <button type="submit" formnovalidate>Save draft</button></p>
+        </form>
+        <form action="faq.html" novalidate><label for="ask">Quick question</label> <input type="text" id="ask"
+                name="ask"> <button>Ask</button></form>
+    </main>
+    <footer>
+        <p><small>&copy; <time datetime="2026">2026</time> DevTech IT Solution</small></p>
+    </footer>
 </body>
+
 </html>
