@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="./">
+    <link rel="icon" href="assets/html.svg">
+    <title>Student Dashboard</title>
+    <style></style>
+</head>
+
+<body>
+    <header>
+        <h1>Student Dashboard</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="internship.html">Internships</a></li>
+                <li><a href="registration.html">Register</a></li>
+                <li><a href="student-dashboard.html">Dashboard</a></li>
+                <li><a href="attendance.html">Attendance</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="html-reference.html">HTML Reference</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h2>Details</h2>
+        <p>Name: Daksh Shah<br>ID: <data value="101">DT-101</data><br>Domain: Full Stack Development</p>
+        <table border="1">
+            <caption>Assigned Tasks</caption>
+            <colgroup>
+                <col span="2">
+            </colgroup>
+            <thead>
+                <tr>
+                    <th>Task</th>
+                    <th>Submission status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Homepage</td>
+                    <td>Submitted</td>
+                </tr>
+                <tr>
+                    <td>Registration form</td>
+                    <td>Pending</td>
+                </tr>
+            </tbody>
+        </table>
+        <h2>Progress</h2>
+        <p><label for="pg">Tasks done</label> <progress id="pg" value="1" max="2">50%</progress></p>
+        <p><label for="at">Attendance</label> <meter id="at" min="0" max="100" low="75" optimum="100"
+                value="100">100%</meter></p>
+        <p>Completed: <output>1 of 2</output></p>
+    </main>
+    <footer>
+        <p><small>&copy; <time datetime="2026">2026</time> DevTech IT Solution</small></p>
+    </footer>
+</body>
+
+</html>
